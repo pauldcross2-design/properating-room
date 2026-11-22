@@ -1,0 +1,467 @@
+PROPERATING ROOM — WEEK 11 NFL + NBA SUNDAY HANDOFF
+Date: Sunday, November 22, 2026
+Persist: 1122-nfl-nba-v15
+Status: tape only. Not a published ticket. Shop live lines.
+
+HOW TO CONTINUE IN A NEW THREAD
+1. Download this file and attach it to the new chat, OR paste it.
+2. Also point the new thread at the live page:
+   https://pauldcross2-design.github.io/properating-room/nfl-w11-1122.html
+3. GitHub source:
+   https://github.com/pauldcross2-design/properating-room/blob/main/nfl-w11-1122.html
+4. Canonical house URL (older MLB desk, do not overwrite blindly):
+   https://pauldcross2-design.github.io/properating-room/
+5. Same project keeps short memory. A brand-new chat outside this project does not.
+   Attach this file. Do not rely on memory alone.
+6. Full 160-row model dumps were truncated in the original chat. Only tops and
+   positive-edge rows below were retained. Re-paste a market if you need every row.
+
+RULES CARRIED FORWARD
+- Model projections and Venom scores are tape, not tickets.
+- No published play until you say so.
+- Minimum 2 plays per game if a game board is built; do not cap at top 2.
+- Parlay grid stays visible.
+- Same-game stacks allowed when the data supports them.
+- Do not send ?v= links. Canonical URL stays clean.
+
+================================================================
+NFL SLATE — APPROX MORNING LINES (ET)
+================================================================
+ARI @ KC     KC -15.5    1:00
+MIA @ BUF    BUF -16.5   1:00
+NO @ CHI     CHI -11.5   1:00
+BAL @ CAR    CAR -2.5    1:00   (home team is CAR in this tape)
+DAL vs TEN   DAL -7.5    1:00
+DET vs TB    DET -3.5    1:00
+PIT @ PHI    PHI -3.5    1:00
+NYJ @ LAC    LAC -3      4:05
+LV @ DEN     DEN -10.5   4:25
+NYG @ JAX    JAX -5.5    4:25
+MIN @ SF     SF -3.5     8:20
+WAS vs CIN   CIN -6      MNF 8:15
+HOU vs IND   already played Thu Nov 19 — dead tape, do not ticket
+
+SURVIVOR CHALK (early): BUF / KC / CHI
+CIRCA CONFIRMED — 568 left
+  BUF 238 (41.9%)
+  CHI  95 (16.7%)
+  DEN  92 (16.2%)
+  DAL  45 (7.9%)
+  HOU  34 (advanced TNF)
+  PIT  34 (6.0%)
+Office pools often CHI ~30%, BUF ~21%.
+Safest win % on tape: BUF ~91%, KC ~90%.
+Note: fade heavy Circa public on BUF only if the path is flexible.
+CHI and DEN are lower ownership relative to win %.
+Contrarian names floated: JAX, DET, CIN.
+
+================================================================
+NBA SUNDAY NOV 22 (approx)
+================================================================
+DET @ ATL    DET -2      224     3:30 ET
+OKC @ MIA    MIA -3.5    231.5   6:00 ET
+ORL @ WAS    ORL -5      221     7:00 ET
+DEN @ CHI    DEN -9      236     7:00 ET
+DAL @ UTA    close       225     7:00 ET
+IND @ NYK    NYK -8.5    216     8:00 ET
+BOS @ GSW    BOS -9      212     8:30 ET
+Watch names only (no priced card): SGA, Giannis, Jokic, Murray,
+Cunningham, Daniels, Flagg, Wagner.
+
+================================================================
+DFSnDONUTS — LADDER PROPS PRIMER
+Source: @DFSnDONUTS Week 11 ladder graphic. Proj + DvP + trends.
+================================================================
+Malachi Fields   WR NYG @ JAX   Rec yds ladder   avg proj 32.7   main 29.5
+  29.5  sim 49%   5/9 56%   -106 DK
+  40+   sim 34.8% 4/9 44%   +163 DK
+  50+   sim 24.1% 3/9 33%   +268 DK
+  60+   sim 16.4% 2/9 22%   +424 DK
+  DvP: JAX vs WR 170.2 Y/G allowed, 5th most
+
+Garrett Wilson   WR NYJ @ LAC   Rec yds ladder   avg proj 69.2   main 65.5
+  65.5  sim 47.6% 5/9 56%   -110 DK
+  80+   sim 35.9% 4/9 44%   +167 DK / +205 FanDuel
+  90+   sim 29%   3/9 33%   +252 DK
+  DvP: LAC vs WR 160 Y/G allowed, 9th most
+
+Malik Washington WR MIA @ BUF   Rec yds ladder   avg proj 35.3   main 27.5
+  27.5  sim ~52.3% 7/9 78%  -115 DK
+  40+   sim 34.9%  4/9 44%  +205 FanDuel
+  50+   sim 24.3%  4/9 44%  +360 FanDuel
+  DvP: BUF vs WR 151 Y/G allowed, 14th of 32
+
+Trevor Lawrence  QB JAX vs NYG  Pass TDs         avg proj 1.6    main 1.5
+  2+    sim 58%    6/9 67%   -130 BetRivers
+  3+    sim 27%    5/9 56%   +300 BetRivers
+  Giants allow 1.39 pass TDs per game to QBs (ranked 8th most)
+
+Dak Prescott     QB DAL vs TEN  Pass yds         avg proj 272    main ~278.5 area
+  279+  sim 54%    5/10 50%  -110 Circa
+  300+  sim 43%    4/10 40%  +165 Fanatics
+  320+  sim 32%    3/10 30%  +220 DK
+  330+  sim 27%    3/10 30%  +276 DK
+  TEN: 281.1 pass yds allowed to QBs, ranked 1st most
+
+Joe Milton III   QB PHI vs PIT  Rush yds         avg proj 33.1   main 34.5
+  37+   sim 53%    1/1 100%  -110 Circa
+  60+   sim 25%    1/1 100%  +360 Fanatics
+  PIT: 12.4 rush yds allowed to QBs, ranked 12th least
+
+Ja'Marr Chase    WR CIN vs WAS  Rec yds ladder   avg proj 88.6   main 94.5
+  94.5  sim 53%    4/9 44%   -115 Hard Rock
+  110+  sim 42%    3/9 33%   +165 BetRivers
+  120+  sim 35%    3/9 33%   +235 BetRivers
+  125+  sim 33%    3/9 33%   +255 FanDuel
+  130+  sim 28%    3/9 33%   +330 BetRivers
+  140+  sim 23%    3/9 33%   +360 ESPN BET
+  150+  sim 18%    2/9 22%   +550 FanDuel
+  WAS: 149.5 rec yds allowed to WRs, 15th of 32
+
+================================================================
+DFSnDONUTS — PROP TRENDS (L5 HIT RATES)
+================================================================
+BEST TOUCHDOWN PROP HIT RATES
+James Cook        BUF vs MIA   Anytime TD  0.5   100%  5/5
+Jahmyr Gibbs      DET vs TB    Anytime TD  0.5    80%  4/5
+Joe Burrow        CIN vs WAS   Pass TDs    2.5   100%  5/5
+Kirk Cousins      MIN vs SF    Pass TDs    1.5    80%  4/5
+Trevor Lawrence   JAX vs NYG   Pass TDs    1.5    80%  4/5
+
+PARLAY PIECES (all listed 100% L5)
+Travis Kelce      KC vs ARI    Rec yds     29.5  5/5
+Malachi Fields    NYG vs JAX   Receptions   1.5  5/5
+Dallas Goedert    PHI vs PIT   Receptions   2.5  5/5
+Breece Hall       NYJ vs LAC   Receptions   1.5  5/5
+Justice Hill      BAL vs CAR   Receptions   1.5  5/5
+Ashton Jeanty     LV vs DEN    Receptions   2.5  5/5
+Alvin Kamara      NO vs CHI    Receptions   1.5  5/5
+
+================================================================
+VENOM ANYTIME TD — top scores
+================================================================
+Player                Game            Score   TD%    Notes
+D'Andre Swift         CHI vs NO       86.0    57%    Cheat Code 2, elite RZ + GL + volume
+James Cook            BUF vs MIA      77.8    53%    Cheat Code 1, elite RZ + volume
+Tony Pollard          TEN vs DAL      75.6    52%    Cheat Code 2, elite RZ + soft TD def
+Emmett Johnson        KC vs ARI       72.6    51%    Cheat Code 1, elite RZ + volume
+Chuba Hubbard         CAR vs BAL      70.2    49%    Due, Cheat Code 2, elite RZ
+Jonah Coleman         DEN vs LV       69.4    49%    Elite RZ + soft TD def
+Javonte Williams      DAL vs TEN      68.8    48%    Due, Cheat Code 2
+Christian McCaffrey   SF vs MIN       67.9    48%    Cheat Code 2, elite RZ + volume
+Chase Brown           CIN vs WAS      65.9    46%    Due, Cheat Code 1
+Jahmyr Gibbs          DET vs TB       65.2    46%    Cheat Code 1, elite RZ + volume
+Omarion Hampton       LAC vs NYJ      65.0    46%    Elite RZ + soft TD def
+Breece Hall           NYJ vs LAC      64.4    45%    Due, Cheat Code 2
+Bucky Irving          TB vs DET       62.9    44%    Cheat Code 2, elite RZ
+
+================================================================
+VENOM PASS YARDS — top scores
+================================================================
+Joe Burrow        CIN vs WAS    100.0   Shootout + soft secondary
+Dak Prescott      DAL vs TEN     97.3   Due + shootout + soft secondary
+J.J. McCarthy     NYG vs JAX     94.6   Soft secondary + air raid
+Jayden Daniels    WAS vs CIN     91.9   Pass-heavy + air raid
+Kirk Cousins      MIN vs SF      89.2   Soft secondary + air raid
+Trevor Lawrence   JAX vs NYG     83.8   Air raid + shootout
+Kyle McCord       MIA vs BUF     81.1   Pass-heavy + soft secondary
+Caleb Williams    CHI vs NO      78.4   Shootout + air raid
+Jared Goff        DET vs TB      75.7   Shootout + air raid
+C.J. Stroud       HOU vs IND     73.0   DEAD — TNF already played
+Jacoby Brissett   BAL vs CAR     70.3   Due + air raid + soft secondary
+Geno Smith        NYJ vs LAC     67.6   Soft secondary + air raid
+
+================================================================
+VENOM PASS TDS — top scores
+================================================================
+Joe Burrow         CIN vs WAS   100.0   Shootout + end-zone touch
+C.J. Stroud        HOU vs IND    97.3   DEAD — TNF
+Dak Prescott       DAL vs TEN    94.6   Shootout + red-zone volume
+Jared Goff         DET vs TB     89.2   Red-zone volume + shootout
+Patrick Mahomes    KC vs ARI     83.8   Shootout + generous end zone
+Kirk Cousins       MIN vs SF     81.1   Red-zone volume + generous end zone
+Geno Smith         NYJ vs LAC    78.4   Due + red-zone volume
+Aaron Rodgers      PIT vs PHI    73.0   Red-zone volume
+Justin Herbert     LAC vs NYJ    70.3   Due + red-zone volume
+Bo Nix             DEN vs LV     67.6   Due + generous end zone + shootout
+Jayden Daniels     WAS vs CIN    62.2   Red-zone volume + shootout
+Josh Allen         BUF vs MIA    56.8   Shootout
+Trevor Lawrence    JAX vs NYG    59.5   Shootout + generous end zone
+Bryce Young        CAR vs BAL    51.4   Due
+Caleb Williams     CHI vs NO     48.6   Shootout
+Tyler Shough       NO vs CHI     43.2   Balanced
+Carson Beck        ARI vs KC     40.5   Red-zone call volume  (name as pasted; verify starter)
+Jacoby Brissett    BAL vs CAR    35.1   Due
+Brock Purdy        SF vs MIN     29.7   Shootout
+Baker Mayfield     TB vs DET     27.0   Due + generous end zone
+Kyle McCord        MIA vs BUF    21.6   Balanced
+Daniel Jones       IND vs HOU    13.5   DEAD — TNF
+Joe Milton III     PHI vs PIT    10.8   Balanced
+Fernando Mendoza   LV vs DEN      8.1   Balanced  (name as pasted; verify starter)
+J.J. McCarthy      NYG vs JAX     5.4   Due
+
+================================================================
+VENOM RUSH YARDS — top scores
+================================================================
+Emmett Johnson      KC vs ARI    100.0   Run-friendly + workhorse
+James Cook          BUF vs MIA    97.8   Run-friendly + workhorse
+Tony Pollard        TEN vs DAL    95.7   Workhorse + soft front
+Jahmyr Gibbs        DET vs TB     94.6   Workhorse + hot ground
+Chuba Hubbard       CAR vs BAL    93.5   Workhorse
+D'Andre Swift       CHI vs NO     92.5   Due + run-friendly + workhorse
+Bhayshul Tuten      JAX vs NYG    91.4   Workhorse + run-friendly
+Javonte Williams    DAL vs TEN    89.2   Workhorse + run-friendly
+Jonah Coleman       DEN vs LV     88.2   Run-friendly + soft front
+Jaylen Warren       PIT vs PHI    87.1   Workhorse + run-friendly
+Omarion Hampton     LAC vs NYJ    84.9   Workhorse
+Bucky Irving        TB vs DET     83.9   Workhorse + hot ground
+David Montgomery    HOU vs IND    82.8   DEAD — TNF
+J.K. Dobbins        DEN vs LV     82.3   Due + run-friendly + soft front
+Ollie Gordon II     MIA vs BUF    78.5   Workhorse
+Derrick Henry       BAL vs CAR    77.4   Workhorse
+Kyle Monangai       CHI vs NO     76.8   Run-friendly + hot ground
+Christian McCaffrey SF vs MIN     75.3   Run-friendly
+Cam Skattebo        NYG vs JAX    74.2   Workhorse
+Breece Hall         NYJ vs LAC    79.6   Due + workhorse
+Chase Brown         CIN vs WAS    73.1   Run-friendly
+Mike Washington Jr. LV vs DEN     73.1   Workhorse
+Saquon Barkley      PHI vs PIT    72.0   Workhorse
+Jonathan Taylor     IND vs HOU    69.9   DEAD — TNF
+Braelon Allen       NYJ vs LAC    69.5   Workhorse
+Jordan Mason        MIN vs SF     68.8   Balanced
+Aaron Jones         MIN vs SF     60.3   Due + workhorse
+Tyler Allgeier      ARI vs KC     60.2   Balanced
+
+================================================================
+VENOM RECEPTIONS — top scores
+================================================================
+CeeDee Lamb         DAL vs TEN   100.0   Due + target magnet + leaky coverage
+Malik Nabers        NYG vs JAX    99.6   Target magnet + reliable hands
+Ja'Marr Chase       CIN vs WAS    99.1   Target magnet + reliable hands
+Isaiah Likely       NYG vs JAX    98.7   Target magnet + pass-heavy
+Justin Jefferson    MIN vs SF     98.2   Due + leaky coverage + target magnet
+Jordyn Tyson        NO vs CHI     97.8   Reliable hands + pass-heavy
+DeVonta Smith       PHI vs PIT    97.3   Leaky coverage + reliable hands
+Trey McBride        ARI vs KC     96.9   Pass-heavy + reliable hands
+Brock Bowers        LV vs DEN     96.4   Pass-heavy + target magnet
+Amon-Ra St. Brown   DET vs TB     96.0   Target magnet + reliable hands
+T.J. Hockenson      MIN vs SF     95.1   Leaky coverage + pass-heavy
+George Pickens      DAL vs TEN    94.6   Leaky coverage + reliable hands
+Zay Flowers         BAL vs CAR    94.2   Due + target magnet
+Ashton Jeanty       LV vs DEN     93.7   Pass-heavy + target magnet
+Dallas Goedert      PHI vs PIT    93.3   Leaky coverage + pass-heavy
+Emeka Egbuka        TB vs DET     92.8   Due + target magnet + leaky coverage
+Chase Brown         CIN vs WAS    92.4   Leaky coverage + target magnet
+Carnell Tate        TEN vs DAL    91.9   Pass-heavy
+Tyler Warren        IND vs HOU    91.5   DEAD — TNF
+Chris Godwin        TB vs DET     91.0   Target magnet + leaky coverage
+Chig Okonkwo        WAS vs CIN    90.6   Pass-heavy + target magnet
+Garrett Wilson      NYJ vs LAC    89.7   Balanced
+Justice Hill        BAL vs CAR    89.2   Target magnet
+Michael Mayer       LV vs DEN     88.8   Pass-heavy + leaky coverage
+George Kittle       SF vs MIN     88.3   Target magnet
+Jonathan Taylor     IND vs HOU    87.9   DEAD — TNF
+Stefon Diggs        WAS vs CIN    87.4   Pass-heavy
+Colston Loveland    CHI vs NO     87.0   Target magnet
+Tee Higgins         CIN vs WAS    86.1   Leaky coverage
+Chris Olave         NO vs CHI     85.7   Pass-heavy + target magnet
+Makai Lemon         PHI vs PIT    95.5   Leaky coverage + pass-heavy
+Malik Washington    MIA vs BUF    85.2   Pass-heavy
+Jahmyr Gibbs        DET vs TB     83.9   Target magnet
+
+================================================================
+MODEL — QB PROJECTION EDGES (user paste, selected)
+Columns: market line / model proj / diff / grade
+Pass attempts default shown only when it was the sort key.
+================================================================
+Josh Johnson    ARI vs KC   Pass yds 160.5 / 168.1  +7.6  B+
+                            Comps    30.5 / 32.4   +1.9  A+
+                            Rec-equiv style grades also A+ on a short market
+Bryce Young     CAR vs BAL  Pass yds 235.5 / 240.5  +5.0  B-
+                            Comps    32.5 / 34.1   +1.6  B
+Aaron Rodgers   PIT vs PHI  Pass yds 208.5 / 217.7  +9.2  B-
+                            Rush yds   0.5 / 5.6   +5.1  B+
+Kyle McCord     MIA vs BUF  Pass yds 185.5 / 194.5  +9.0  A
+                            Comps    29.5 / 31.1   +1.6  A-
+                            Completions-style 17.5 / 19.2 +1.7 A
+Geno Smith      NYJ vs LAC  Pass yds 222.5 / 232.1  +9.6  B
+                            Rush yds   3.5 / 6.6   +3.1  B
+Jared Goff      DET vs TB   Pass yds 254.5 / 245.9  -8.6  B+   UNDER lean
+Bo Nix          DEN vs LV   Pass yds 216.5 / 207.3  -9.2  B+   UNDER lean
+                            Rush yds  10.5 / 17.7  +7.2  B+
+Justin Herbert  LAC vs NYJ  Pass yds 200.5 / 209.8  +9.3  B
+                            Comps    27.5 / 29.3   +1.8  A-
+Caleb Williams  CHI vs NO   Pass yds 238.5 / 247.1  +8.6  B
+                            Comps    28.5 / 30.2   +1.7  A+
+                            Rush yds  17.5 / 23.2  +5.7  B+
+Jayden Daniels  WAS vs CIN  Pass yds 226.5 / 235.2  +8.7  B
+                            Comps    31.5 / 33.0   +1.5  A-
+                            Rush yds  41.5 / 34.0  -7.5  A-   UNDER lean
+Josh Allen      BUF vs MIA  Pass yds 227.5 / 225.6  -1.9  C+   slight under
+                            Comps    26.5 / 28.4   +1.9  B+
+                            Rush yds  23.5 / 30.1  +6.6  B+
+Joe Milton III  PHI vs PIT  Pass yds 185.5 / 193.4  +7.9  B+
+                            Comps    30.5 / 32.5   +2.0  B+
+                            Rush yds  34.5 / 42.8  +8.3  B+
+Kirk Cousins    MIN vs SF   Pass yds tape started 231.5 area; full row truncated
+
+================================================================
+MODEL — RB PROJECTION EDGES (user paste, workhorse slice)
+Carries line / proj, rush yds line / proj
+================================================================
+Bucky Irving      TB    Carries 16.5 / 17.1 +0.6    Rush 64.5 / 72.8 +8.3
+Emmett Johnson    KC    Carries 19.5 / 17.8 -1.7    Rush 87.5 / 79.2 -8.3
+Chuba Hubbard     CAR   Carries 18.5 / 18.0 -0.5    Rush 75.5 / 78.4 +2.9
+                        Rec yds 19.5 / 24.3 +4.8
+Tony Pollard      TEN   Carries 16.5 / 18.0 +1.5    Rush 70.5 / 78.5 +8.0
+Javonte Williams  DAL   Carries 19.5 / 18.5 -1.0    Rush 77.5 / 77.4 -0.1
+James Cook        BUF   Carries 18.5 / 19.6 +1.1    Rush 93.5 / 94.2 +0.7
+Jahmyr Gibbs      DET   Carries 19.5 / 20.1 +0.6    Rush 84.5 / 92.4 +7.9
+Deep backups (Hull, VanSumeren, Tyus, Laube, Luepke, Ali, Donaldson)
+were on the sort but have sub-1.2 carry projections. Not plays.
+
+================================================================
+MODEL SHOP EDGES — POSITIVE OR NOTABLE
+Format: side, line, proj, edge, book, score. TNF Nov 19 rows marked DEAD.
+================================================================
+
+RECEPTIONS (best edges from the long board)
+Devaughn Vele      NO @ CHI     O 2.5    proj 3.34   +12.4%  Bovada +140     score 253.6
+Myles Price        MIN @ SF     O 1.5    proj 1.64   +13.6%  FanDuel +178    score 243.5
+Gunnar Helm        TEN vs DAL   U 2.5    proj 2.37   +10.8%  BetMGM +125     score 242.3
+T.J. Hockenson     MIN @ SF     U 4.5    proj 4.44   +10.8%  Circa +125      score 240.7
+Bam Knight         ARI @ KC     U 1.5    proj 1.42    +8.7%  Bovada +115     score 240.4
+Ja'Kobi Lane       BAL vs CAR   U 2.5    proj 2.22    +8.7%  DK +115         score 235.8
+Ollie Gordon II    MIA @ BUF    U 2.5    proj 1.83    +6.4%  BetOnline +105  score 225.7
+Bucky Irving       TB vs DET    U 2.5    proj 2.32    ~+6%   FanDuel +106
+Deion Burks / Tank Dell were on the IND/HOU Thu board — DEAD.
+
+RECEIVING YARDS (edges were small; tops only)
+Ollie Gordon II    MIA @ BUF    U 15.5   proj 11.95   +0.8%  BetMGM
+Alvin Kamara       NO @ CHI     O 12.5   proj 20.8    +1.0%  FanDuel     (rec-yds line as pasted)
+Kalif Raymond      CHI vs NO    O 22.5   proj 32.3    ~0     BetOnline
+Marvin Mims Jr.    DEN vs LV    O 9.5    proj 19.21   ~0     DK
+Isaac TeSlaa       DET vs TB    O 15.5   proj 22.76   +0.1%  DK
+Isaiah Likely      NYG @ JAX    O 47.5   proj 56.06   +0.1%  DK
+Bucky Irving       TB vs DET    U 15.5   proj 14.31   +0.3%  DK
+Ja'Marr Chase      CIN vs WAS   U 94.5   proj 87.68   -5.5%  Circa   (model under, Venom still loves targets)
+Tee Higgins        CIN vs WAS   U 75.5   proj 70.5    -5.5%  Circa
+Rashee Rice        KC vs ARI    U 48.5   proj 43.65   -6.2%  DK
+
+QB PASS YARDS SHOP
+Caleb Williams     CHI vs NO    O 238.5  proj 247.09  +0.3%  Circa    score 180.5
+Justin Herbert     LAC vs NYJ   O 200.5  proj 209.8   -0.2%  Fanatics
+Kyle McCord        MIA @ BUF    O 185.5  proj 194.51  +0.3%  Fanatics
+Jayden Daniels     WAS vs CIN   O 226.5  proj 235.23  -0.1%  DK
+Bryce Young        CAR vs BAL   O 235.5  proj 240.52  -1.3%  BetMGM
+Joe Milton III     PHI vs PIT   O 185.5  proj 193.42  -0.1%  DK
+Kirk Cousins       MIN @ SF     O 231.5  proj 233.37  -0.6%  BetOnline
+UNDER side of the same board (model below the number):
+Jared Goff         DET vs TB    U 254.5  proj 245.9   -5.4% vs book (book is the favorite side)
+Trevor Lawrence    JAX vs NYG   U 240.5  proj 231.32
+Baker Mayfield     TB vs DET    U 211.5  proj 204.99
+Cam Ward           TEN vs DAL   U 241.5  proj 233.21
+Joe Burrow         CIN vs WAS   U 305.5  proj 296.89
+Bo Nix             DEN vs LV    U 216.5  proj 207.34
+Patrick Mahomes    KC vs ARI    U 246.5  proj 237.79
+Dak Prescott       DAL vs TEN   U 280.5  proj 271.07
+Josh Allen         BUF vs MIA   U 227.5  proj 225.6
+Daniel Jones and C.J. Stroud rows are DEAD (Thu).
+
+RUSHING YARDS SHOP
+Derrick Henry      BAL vs CAR   U 65.5   proj 59.42   +3.5%  BetOnline   score 210.6
+Saquon Barkley     PHI vs PIT   U 55.5   proj 46.39   -0.9%  FanDuel
+Jayden Daniels     WAS vs CIN   U 41.5   proj 34.01   +0.3%  Circa
+Bryce Young        CAR vs BAL   U 6.5    proj 6.17    +0.2%  FanDuel
+Josh Johnson       ARI @ KC     U 17.5   proj 9.72    -1.3%  Circa  (model far under)
+Emari Demercado / Seth McGowan / David Montgomery rows are DEAD (Thu).
+
+RUSH ATTEMPTS SHOP
+Derrick Henry      BAL vs CAR   U 16.5   proj 15.72   +6.1%  BetOnline +100   score 222.3
+Javonte Williams   DAL vs TEN   U 19.5   proj 18.53   +5.4%  BetOnline
+Bam Knight         ARI @ KC     U 7.5    proj 5.59    +3.5%  Bovada
+Jordan Mason       MIN @ SF     U 11.5   proj 10.71   +2.8%  BetOnline
+Emmett Johnson     KC vs ARI    U 19.5   proj 17.83   +4.7%  BetOnline +100
+Bhayshul Tuten     JAX vs NYG   U 16.5   proj 15.86   +5.0%  Bovada +105
+Ollie Gordon II    MIA @ BUF    U 15.5   proj 14.72   +1.6%  BetOnline
+D'Andre Swift      CHI vs NO    U 15.5   proj 14.64   +2.8%  DK
+Saquon Barkley     PHI vs PIT   U 14.5   (row truncated after the line)
+James Cook         BUF vs MIA   O 18.5   proj 19.65   book -125, edge negative vs model
+Jahmyr Gibbs       DET vs TB    O 19.5   proj 20.14   slight over, price not plus-EV on the paste
+
+QB COMPLETIONS / VOLUME SHOP (two boards were pasted)
+Josh Allen         BUF vs MIA   O 26.5   proj 28.44   +6.0%  DK          score 231.1
+Justin Herbert     LAC vs NYJ   O 27.5   proj 29.26   +6.7%  BetOnline   score 229.3
+Jayden Daniels     WAS vs CIN   O 31.5   proj 33.04   +6.2%  DK          score 225.2
+Josh Johnson       ARI @ KC     O 30.5   proj 32.36   +5.5%  BetMGM      score 216.5
+Fernando Mendoza   LV vs DEN    O 30.5   proj 32.36   +3.2%  BetOnline   (verify starter)
+Caleb Williams     CHI vs NO    O 28.5   proj 30.23   +1.3%  DK
+Joe Milton III     PHI vs PIT   O 30.5   proj 32.48   +1.1%  DK
+Kyle McCord        MIA @ BUF    O 29.5   proj 31.09   +1.3%  DK
+
+Second completions board (lower lines, bigger plus edges):
+Kyle McCord        MIA @ BUF    O 17.5   proj 19.19   +6.9%  BetOnline +106  score 220.1
+Fernando Mendoza   LV vs DEN    O 17.5   proj 19.29   +4.2%  BetMGM
+Joe Milton III     PHI vs PIT   O 18.5   proj 20.22   +3.2%  DK
+Josh Johnson       ARI @ KC     O 17.5   proj 19.19   +2.6%  DK
+Jayden Daniels     WAS vs CIN   O 20.5   proj 22.09   +2.7%  BetMGM +105
+Justin Herbert     LAC vs NYJ   O 18.5   proj 19.26   +1.5%  BetMGM
+Aaron Rodgers      PIT vs PHI   O 19.5   proj 20.4    +1.5%  Bovada
+Bo Nix             DEN vs LV    U 20.5   proj 19.21   +1.2%  BetMGM
+Baker Mayfield     TB vs DET    U 19.5   proj 19.1    flat
+
+QB INTERCEPTIONS SHOP
+Caleb Williams     CHI vs NO    U 1.5    proj 1.47    +14.4% BetRivers +170  score 248.2
+Aaron Rodgers      PIT vs PHI   O 1.5    proj 1.51     +7.8% DK +159         score 199.2
+Bo Nix             DEN vs LV    U 1.5    proj 1.32     +5.9% Circa +120
+Josh Johnson       ARI @ KC     O 0.5    proj 1.08     +5.5% DK +100
+Josh Allen         BUF vs MIA   U 1.5    proj 1.33     +5.1% DK +116
+Joe Burrow         CIN vs WAS   U 2.5    proj 2.03     +4.9% Circa +110
+Kyle McCord        MIA @ BUF    O 0.5    proj 1.38     -1.4% FanDuel (model over, price not plus)
+
+================================================================
+NAMES THAT SHOW UP ON 3+ BOARDS (overlap, not a ticket)
+================================================================
+Ja'Marr Chase       Venom rec 99.1, pass-game environment, DFSnDONUTS ladder, L5 not the TD piece
+James Cook          Venom ATD 77.8, Venom rush 97.8, DFSnDONUTS ATD 5/5, carry proj over
+Jahmyr Gibbs        Venom ATD 65.2, Venom rush 94.6, DFSnDONUTS ATD 4/5, rush yds +7.9
+Joe Burrow          Venom pass yds 100, Venom pass TD 100, DFSnDONUTS pass TD 5/5, INT under +4.9
+Dak Prescott        Venom pass yds 97.3, Venom pass TD 94.6, DFSnDONUTS 279+ ladder
+Caleb Williams      Pass yds over, comps over, INT under +14.4, Venom pass yds 78.4
+Trevor Lawrence     DFSnDONUTS 2+ TD, Venom pass TD 59.5, pass yds model under 240.5
+Kyle McCord         Pass yds +9, comps +6.9 shop, Venom pass yds 81.1
+Joe Milton III      Rush yds model +8.3, DFSnDONUTS rush ladder, comps over
+Jayden Daniels      Pass yds/comps over, rush yds model under 41.5
+Justin Herbert      Comps +6.7 shop, pass yds over, Venom pass TD 70.3 due
+D'Andre Swift       Venom ATD 86.0 top, rush attempts model under 15.5
+Emmett Johnson      Venom rush yds 100, rush attempts model under 19.5
+Tony Pollard        Venom ATD 75.6, Venom rush 95.7, carry and rush-yd model overs
+Breece Hall         Venom ATD due, DFSnDONUTS rec 1.5 5/5, Venom rush 79.6
+Alvin Kamara        DFSnDONUTS rec 1.5 5/5, rec-yds model over 12.5
+Dallas Goedert      DFSnDONUTS rec 2.5 5/5, Venom rec 93.3
+T.J. Hockenson      Venom rec 95.1 AND model says under 4.5 receptions — conflict, do not force
+Derrick Henry       Model under rush yds 65.5 (+3.5%) and under attempts 16.5 (+6.1%), Venom rush only 77.4
+CeeDee Lamb         Venom rec 100 due
+Malik Nabers        Venom rec 99.6
+Justin Jefferson    Venom rec 98.2 due
+Trey McBride        Venom rec 96.9
+Brock Bowers        Venom rec 96.4
+Amon-Ra St. Brown   Venom rec 96.0
+
+CONFLICTS TO RESOLVE BEFORE ANY TICKET
+- Hockenson: Venom loves targets, shop model is under 4.5 receptions.
+- Emmett Johnson: Venom rush-yard score 100, model is under 19.5 attempts and under 87.5 rush yards.
+- Henry: model is a clear under on yards and attempts; Venom score is only mid-pack.
+- Goff: model under 254.5 pass yards, Venom pass-yard score still 75.7.
+- Dak: model under 280.5, Venom and DFSnDONUTS both like the over / ladder.
+- Chase: Venom receptions 99, shop model under 94.5 yards.
+- Starter-name fights on the paste: Carson Beck (ARI), Fernando Mendoza (LV), Joe Milton (PHI), Kyle McCord (MIA), J.J. McCarthy listed at NYG. Verify actives before using those rows.
+
+WHAT WAS NOT FULLY STORED
+- Full 70+ RB projection dump below the workhorse slice.
+- Full 160-row reception, receiving-yard, and long-shot shop boards (only tops kept).
+- Anytime-TD shop board beyond the Venom score list.
+- Priced NBA props. Sunday NBA is slate + watch names only.
+- Live in-game numbers. This file is the pre-noon CT Nov 22 snapshot.
+
+END OF HANDOFF
